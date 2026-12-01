@@ -37,19 +37,19 @@ class ContadorPalabras(QtWidgets.QMainWindow):
         
         #aqui abajo logica 
         if cantidadPalabras >= 20:
-            self.tvPalabras.setStyleSheet("color: #ff756b")
+            self.tvPalabras.setStyleSheet("color: #6a00ff")
         else:
             self.tvPalabras.setStyleSheet("color: #000000")
         
         
         if totalCaracteres >= 120:
-            self.tvCaracteres.setStyleSheet("color: #ff756b")
+            self.tvCaracteres.setStyleSheet("color: #37ff00")
         else:
             self.tvCaracteres.setStyleSheet("color: #000000")
 
         
-if __name__ == "__main__":
-    app = QtWidgets.QApplication(sys.argv)
-    ventana = ContadorPalabras()
-    ventana.show()
-    sys.exit(app.exec_())
+
+app = QtWidgets.QApplication(sys.argv)
+ventana = ContadorPalabras()
+ventana.show()
+sys.exit(app.exec_())
